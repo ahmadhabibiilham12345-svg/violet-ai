@@ -59,186 +59,76 @@
       background: rgba(12, 8, 22, 0.28);
     }
 
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 11px;
-      margin-bottom: 18px;
-    }
-
+    .brand { display: flex; align-items: center; gap: 11px; margin-bottom: 18px; }
     .brand-mark {
-      width: 42px;
-      height: 42px;
-      display: grid;
-      place-items: center;
-      flex: 0 0 auto;
-      border-radius: 13px;
-      background: linear-gradient(135deg, #a78bfa, #6d28d9);
-      box-shadow: 0 8px 24px rgba(124, 58, 237, 0.35);
-      font-size: 20px;
+      width: 42px; height: 42px; display: grid; place-items: center; flex: 0 0 auto;
+      border-radius: 13px; background: linear-gradient(135deg, #a78bfa, #6d28d9);
+      box-shadow: 0 8px 24px rgba(124, 58, 237, 0.35); font-size: 20px;
     }
-
     .brand h1 { margin: 0; font-size: 16px; }
     .brand span { display: block; margin-top: 3px; color: var(--muted); font-size: 11px; }
-
     .new-chat {
-      width: 100%;
-      padding: 11px;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      color: var(--text);
-      background: rgba(167, 139, 250, 0.1);
-      cursor: pointer;
+      width: 100%; padding: 11px; border: 1px solid var(--border); border-radius: 12px;
+      color: var(--text); background: rgba(167, 139, 250, 0.1); cursor: pointer;
     }
-
     .new-chat:hover { background: rgba(167, 139, 250, 0.17); }
-
     .history-title {
-      margin: 20px 4px 8px;
-      color: var(--muted);
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
+      margin: 20px 4px 8px; color: var(--muted); font-size: 11px; font-weight: 700;
+      letter-spacing: 0.08em; text-transform: uppercase;
     }
-
-    .history {
-      flex: 1;
-      overflow-y: auto;
-      scrollbar-width: thin;
-    }
-
+    .history { flex: 1; overflow-y: auto; scrollbar-width: thin; }
     .history-item {
-      width: 100%;
-      margin-bottom: 6px;
-      padding: 10px;
-      overflow: hidden;
-      border: 0;
-      border-radius: 10px;
-      color: var(--muted);
-      background: transparent;
-      text-align: left;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-      cursor: pointer;
+      width: 100%; margin-bottom: 6px; padding: 10px; overflow: hidden; border: 0;
+      border-radius: 10px; color: var(--muted); background: transparent; text-align: left;
+      text-overflow: ellipsis; white-space: nowrap; cursor: pointer;
     }
-
-    .history-item:hover, .history-item.active {
-      color: var(--text);
-      background: rgba(167, 139, 250, 0.12);
-    }
-
+    .history-item:hover, .history-item.active { color: var(--text); background: rgba(167, 139, 250, 0.12); }
     .main { min-width: 0; display: flex; flex-direction: column; }
-
     .topbar {
-      height: 70px;
-      display: flex;
-      align-items: center;
-      padding: 0 22px;
+      height: 70px; display: flex; align-items: center; padding: 0 22px;
       border-bottom: 1px solid var(--border);
     }
-
-    .status {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-left: auto;
-      color: var(--muted);
-      font-size: 12px;
-    }
-
+    .status { display: inline-flex; align-items: center; gap: 8px; margin-left: auto; color: var(--muted); font-size: 12px; }
     .status::before {
-      width: 8px;
-      height: 8px;
-      content: "";
-      border-radius: 50%;
-      background: #a78bfa;
+      width: 8px; height: 8px; content: ""; border-radius: 50%; background: #a78bfa;
       box-shadow: 0 0 10px #a78bfa;
     }
-
-    .chat {
-      flex: 1;
-      overflow-y: auto;
-      padding: 24px;
-      scroll-behavior: smooth;
-    }
-
-    .message {
-      display: flex;
-      margin-bottom: 16px;
-      animation: appear 0.18s ease-out;
-    }
-
+    .chat { flex: 1; overflow-y: auto; padding: 24px; scroll-behavior: smooth; }
+    .message { display: flex; margin-bottom: 16px; animation: appear 0.18s ease-out; }
     .message.user { justify-content: flex-end; }
-
     .bubble {
-      max-width: min(82%, 560px);
-      padding: 12px 15px;
-      border: 1px solid var(--border);
-      border-radius: 5px 16px 16px 16px;
-      background: var(--surface-2);
-      line-height: 1.58;
-      overflow-wrap: anywhere;
-      white-space: pre-wrap;
+      max-width: min(82%, 560px); padding: 12px 15px; border: 1px solid var(--border);
+      border-radius: 5px 16px 16px 16px; background: var(--surface-2); line-height: 1.58;
+      overflow-wrap: anywhere; white-space: pre-wrap;
     }
-
     .user .bubble {
-      border-radius: 16px 5px 16px 16px;
-      border-color: rgba(196, 181, 253, 0.24);
+      border-radius: 16px 5px 16px 16px; border-color: rgba(196, 181, 253, 0.24);
       background: linear-gradient(135deg, #7c3aed, #9333ea);
     }
-
     .bubble.error { border-color: rgba(251, 113, 133, 0.28); color: #fecdd3; }
     .loading { color: var(--muted); }
-
     .suggestions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-
     .suggestion {
-      padding: 8px 11px;
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      color: #d8ccff;
-      background: rgba(167, 139, 250, 0.07);
-      cursor: pointer;
+      padding: 8px 11px; border: 1px solid var(--border); border-radius: 999px;
+      color: #d8ccff; background: rgba(167, 139, 250, 0.07); cursor: pointer;
     }
-
     .composer {
-      display: flex;
-      gap: 10px;
-      padding: 16px;
-      border-top: 1px solid var(--border);
+      display: flex; gap: 10px; padding: 16px; border-top: 1px solid var(--border);
       background: rgba(8, 5, 15, 0.26);
     }
-
     #message-input {
-      min-width: 0;
-      flex: 1;
-      padding: 13px 15px;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      outline: none;
-      color: var(--text);
-      background: rgba(255, 255, 255, 0.045);
-      font-size: 15px;
+      min-width: 0; flex: 1; padding: 13px 15px; border: 1px solid var(--border);
+      border-radius: 14px; outline: none; color: var(--text);
+      background: rgba(255, 255, 255, 0.045); font-size: 15px;
     }
-
     #message-input:focus { border-color: rgba(167, 139, 250, 0.72); box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.14); }
     #message-input::placeholder { color: #81758e; }
-
     .send {
-      min-width: 78px;
-      border: 0;
-      border-radius: 14px;
-      color: white;
-      background: linear-gradient(135deg, #8b5cf6, #6d28d9);
-      font-weight: 700;
-      cursor: pointer;
+      min-width: 78px; border: 0; border-radius: 14px; color: white;
+      background: linear-gradient(135deg, #8b5cf6, #6d28d9); font-weight: 700; cursor: pointer;
     }
-
     .send:disabled { opacity: 0.55; cursor: wait; }
-
     @keyframes appear { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: none; } }
-
     @media (max-width: 620px) {
       body { padding: 0; }
       .app { width: 100%; height: 100dvh; min-height: 420px; grid-template-columns: 1fr; border: 0; border-radius: 0; }
@@ -256,10 +146,7 @@
     <aside class="sidebar">
       <div class="brand">
         <div class="brand-mark">✦</div>
-        <div>
-          <h1>Violet AI</h1>
-          <span>Asisten bro kamu</span>
-        </div>
+        <div><h1>Violet AI</h1><span>Asisten bro kamu</span></div>
       </div>
       <button class="new-chat" id="new-chat" type="button">＋ Chat baru</button>
       <div class="history-title">History chat</div>
@@ -267,13 +154,8 @@
     </aside>
 
     <section class="main">
-      <header class="topbar">
-        <strong>Violet AI</strong>
-        <div class="status">Online</div>
-      </header>
-
+      <header class="topbar"><strong>Violet AI</strong><div class="status">Online</div></header>
       <div class="chat" id="chat" aria-live="polite"></div>
-
       <form class="composer" id="chat-form" autocomplete="off">
         <input id="message-input" type="text" maxlength="1500" placeholder="Ketik pesan buat Violet AI..." required>
         <button class="send" id="send-button" type="submit">Kirim</button>
@@ -289,7 +171,7 @@
     const historyBox = document.getElementById('history');
     const newChatButton = document.getElementById('new-chat');
 
-    const SYSTEM_PROMPT = 'Kamu adalah Violet AI, asisten ramah bahasa Indonesia gaul, panggil user \'bro\'';
+    const SYSTEM_PROMPT = "Kamu adalah Violet AI, asisten ramah bahasa Indonesia gaul, panggil user 'bro', jawab singkat dan membantu.";
     const STORAGE_KEY = 'violet-ai-history-v1';
 
     let conversations = loadConversations();
@@ -367,26 +249,37 @@
     }
 
     async function askViolet(message) {
-      const active = getActive();
-      const messages = [
-        { role: 'system', content: SYSTEM_PROMPT },
-        ...active.messages.slice(-10).map(item => ({ role: item.role, content: item.content }))
-      ];
-
-      const response = await fetch('https://text.pollinations.ai/', {
+      const response = await fetch('https://text.pollinations.ai/openai', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           model: 'openai',
-          messages,
-          temperature: 0.7
+          messages: [
+            { role: 'system', content: SYSTEM_PROMPT },
+            { role: 'user', content: message }
+          ]
         })
       });
 
-      if (!response.ok) throw new Error('API error');
-      const text = await response.text();
-      if (!text || text.includes('<html')) throw new Error('Invalid response');
-      return text.trim();
+      const responseText = await response.text();
+      let data;
+      try {
+        data = JSON.parse(responseText);
+      } catch {
+        throw new Error(responseText || `Server mengembalikan respons tidak valid (HTTP ${response.status})`);
+      }
+
+      if (!response.ok) {
+        const serverError = data?.error?.message || data?.error || data?.message || responseText;
+        throw new Error(typeof serverError === 'string' ? serverError : JSON.stringify(serverError));
+      }
+
+      const reply = data?.choices?.[0]?.message?.content;
+      if (typeof reply !== 'string' || !reply.trim()) {
+        const detail = data?.error?.message || data?.error || 'Respons server tidak berisi choices[0].message.content';
+        throw new Error(typeof detail === 'string' ? detail : JSON.stringify(detail));
+      }
+      return reply.trim();
     }
 
     form.addEventListener('submit', async event => {
@@ -413,8 +306,9 @@
         addMessage(reply, 'assistant');
         active.messages.push({ role: 'assistant', content: reply });
       } catch (error) {
+        loadingBubble.classList.remove('loading');
         loadingBubble.classList.add('error');
-        loadingBubble.textContent = 'server sibuk, coba lagi';
+        loadingBubble.textContent = error.message || String(error);
       } finally {
         saveConversations();
         sendButton.disabled = false;
